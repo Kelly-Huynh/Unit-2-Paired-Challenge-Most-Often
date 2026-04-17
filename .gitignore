@@ -1,1 +1,4 @@
 *venv*/
+**/__pycache__
+tests/__pycache__
+tests/__pycache__/test_most_often.cpython-315-pytest-9.0.3.pyc
